@@ -1,7 +1,8 @@
 # Using Universal UPnP
 1. Create a Mapping by clicking the "New Mapping" button:
 	* Name - This can be anything. Just used to identify mapping on router page.
-	* Port - This is the port you want to open.
+	* Port Begin - This is the first port of the range you want to open.
+	* Port End - This is the last port of the range you want to open.
 	* Protocol - This is the protocol you want to use with the port.
 2. Select the newly made mapping and click the "Start Mapping" button. This will open the port.
 3. The entry in the list should now show that it is running.
@@ -9,3 +10,4 @@
 # Note
 * The program will close all ports when it is closed/exitted, so it needs to remain running while the port is in use.
 * You **can** open multiple ports all at once.
+* If you only want to open one port, set both **Port Begin** and **Port End** to the same value.
