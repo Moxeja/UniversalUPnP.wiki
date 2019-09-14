@@ -1,9 +1,9 @@
 # Using Universal UPnP
 1. Create a Mapping by clicking the "New Mapping" button:
-	* Name - This can be anything. Just used to identify mapping on router page.
+	* Name - This can be anything. Just used to identify mapping on router page and in the UI.
 	* Port Begin - This is the first port of the range you want to open.
 	* Port End - This is the last port of the range you want to open.
-	* Protocol - This is the protocol you want to use with the port.
+	* Protocol - This is the protocol you want to use with the port(s).
 2. Select the newly made mapping and click the "Start Mapping" button. This will open the port.
 3. The entry in the list should now show that it is running.
 4. When done using the port, select the mapping and click the "Stop Mapping" button.
