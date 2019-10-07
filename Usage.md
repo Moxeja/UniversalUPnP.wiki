@@ -20,7 +20,7 @@ This will show a list of commands that can be used:
 
 | Commands	 | Explanation								   |
 |--------------- | :---------------------------------------------------------------------: |
-| -list		 | Shows a list mappings present in file 				   |
+| -list		 | Shows a list of mappings present in file 				   |
 | -startall	 | Starts all mappings present in file					   |
 | -start [index] | Starts a specific mapping, see -list to know what indexes are available |
 | -create	 | Creates a template file that can be edited 				   |
