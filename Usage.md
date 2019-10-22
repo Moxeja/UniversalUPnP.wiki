@@ -27,7 +27,7 @@ This will show a list of commands that can be used:
 | ? 		 | Lists all commands 							   |
 
 # Note
-* The program will close all ports when it is closed/exited, so it needs to remain running while the port is in use.
+* The program will close all ports when it is closed/exited (only GUI mode), so it needs to remain running while the port is in use.
 * You **can** open multiple ports all at once.
 * To make using command line mode easier, you can make all of your port mappings in GUI mode and then copy the file over to whatever system you are using command line mode on.
 * If you don't specify any commands when trying to run the application in command line mode, it will start in GUI mode.
